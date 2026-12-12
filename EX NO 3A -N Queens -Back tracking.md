@@ -33,8 +33,8 @@ If there is no solution to the problem  print  "Solution does not exist"
 ```
 /*
 
-Developed by: VIMALA SAHANA W
-Register Number:212223040241
+Developed by: SURYAMALAR V
+Register Number:212223230224
 */
 
 import java.util.Scanner;
