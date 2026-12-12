@@ -1,7 +1,7 @@
 
 
 # EX 3C Tug of War problem - Backtracking.
-# DATE : 27-08-26
+# DATE : 12-12-26
 ## AIM:
 To write a Java program to for given constraints.
 Given an integer array nums, return true if you can partition the array into two subsets such that the sum of the elements in both subsets is equal or false otherwise.
